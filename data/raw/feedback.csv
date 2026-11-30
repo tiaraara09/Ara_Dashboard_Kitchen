@@ -1,0 +1,651 @@
+feedback_id,order_id,rating,theme,review_text
+F00001,ORD00001,5,Harga terjangkau,Rasanya enak dan akan kembali
+F00002,ORD00002,3,Pesanan terlambat,Pesanan datang agak terlambat
+F00003,ORD00003,4,Tempat nyaman,Tempat nyaman untuk makan
+F00004,ORD00004,4,Porsi sesuai,Pelayanan cukup cepat
+F00005,ORD00005,4,Pelayanan cepat,Porsi dan minuman memuaskan
+F00006,ORD00006,5,Pesanan terlambat,Harga sesuai dengan kualitas
+F00007,ORD00007,5,Pesanan terlambat,Harga sesuai dengan kualitas
+F00008,ORD00008,4,Harga terjangkau,Porsi dan minuman memuaskan
+F00009,ORD00009,4,Rasa enak,Pelayanan cukup cepat
+F00010,ORD00010,4,Tempat nyaman,Porsi dan minuman memuaskan
+F00011,ORD00011,4,Rasa enak,Pelayanan cukup cepat
+F00012,ORD00012,3,Harga terjangkau,Pelayanan cukup cepat
+F00013,ORD00013,5,Pesanan terlambat,Pesanan datang agak terlambat
+F00014,ORD00014,3,Harga terjangkau,Harga sesuai dengan kualitas
+F00015,ORD00015,5,Porsi sesuai,Pesanan datang agak terlambat
+F00016,ORD00016,3,Tempat nyaman,Pesanan datang agak terlambat
+F00017,ORD00017,5,Tempat nyaman,Tempat nyaman untuk makan
+F00018,ORD00018,3,Harga terjangkau,Pesanan datang agak terlambat
+F00019,ORD00019,5,Pelayanan cepat,Tempat nyaman untuk makan
+F00020,ORD00020,5,Porsi sesuai,Tempat nyaman untuk makan
+F00021,ORD00021,2,Porsi sesuai,Pesanan datang agak terlambat
+F00022,ORD00022,5,Tempat nyaman,Pesanan datang agak terlambat
+F00023,ORD00023,4,Porsi sesuai,Pelayanan cukup cepat
+F00024,ORD00024,4,Rasa enak,Rasanya enak dan akan kembali
+F00025,ORD00025,3,Pelayanan cepat,Pelayanan cukup cepat
+F00026,ORD00026,5,Pelayanan cepat,Tempat nyaman untuk makan
+F00027,ORD00027,5,Tempat nyaman,Rasanya enak dan akan kembali
+F00028,ORD00028,4,Pelayanan cepat,Pelayanan cukup cepat
+F00029,ORD00029,5,Harga terjangkau,Porsi dan minuman memuaskan
+F00030,ORD00030,3,Porsi sesuai,Pelayanan cukup cepat
+F00031,ORD00031,2,Harga terjangkau,Harga sesuai dengan kualitas
+F00032,ORD00032,4,Harga terjangkau,Rasanya enak dan akan kembali
+F00033,ORD00033,2,Rasa enak,Porsi dan minuman memuaskan
+F00034,ORD00034,4,Pelayanan cepat,Pelayanan cukup cepat
+F00035,ORD00035,4,Porsi sesuai,Tempat nyaman untuk makan
+F00036,ORD00036,4,Porsi sesuai,Harga sesuai dengan kualitas
+F00037,ORD00037,3,Rasa enak,Pelayanan cukup cepat
+F00038,ORD00038,5,Rasa enak,Pesanan datang agak terlambat
+F00039,ORD00039,4,Porsi sesuai,Harga sesuai dengan kualitas
+F00040,ORD00040,5,Pelayanan cepat,Rasanya enak dan akan kembali
+F00041,ORD00041,4,Pesanan terlambat,Rasanya enak dan akan kembali
+F00042,ORD00042,4,Porsi sesuai,Harga sesuai dengan kualitas
+F00043,ORD00043,3,Porsi sesuai,Pelayanan cukup cepat
+F00044,ORD00044,5,Harga terjangkau,Porsi dan minuman memuaskan
+F00045,ORD00045,3,Tempat nyaman,Porsi dan minuman memuaskan
+F00046,ORD00046,3,Porsi sesuai,Porsi dan minuman memuaskan
+F00047,ORD00047,5,Pesanan terlambat,Porsi dan minuman memuaskan
+F00048,ORD00048,5,Porsi sesuai,Harga sesuai dengan kualitas
+F00049,ORD00049,4,Harga terjangkau,Tempat nyaman untuk makan
+F00050,ORD00050,1,Minuman segar,Porsi dan minuman memuaskan
+F00051,ORD00051,3,Porsi sesuai,Tempat nyaman untuk makan
+F00052,ORD00052,4,Rasa enak,Pesanan datang agak terlambat
+F00053,ORD00053,5,Tempat nyaman,Rasanya enak dan akan kembali
+F00054,ORD00054,4,Porsi sesuai,Porsi dan minuman memuaskan
+F00055,ORD00055,1,Rasa enak,Pesanan datang agak terlambat
+F00056,ORD00056,3,Pesanan terlambat,Porsi dan minuman memuaskan
+F00057,ORD00057,4,Tempat nyaman,Tempat nyaman untuk makan
+F00058,ORD00058,5,Pelayanan cepat,Pelayanan cukup cepat
+F00059,ORD00059,1,Harga terjangkau,Pesanan datang agak terlambat
+F00060,ORD00060,2,Minuman segar,Porsi dan minuman memuaskan
+F00061,ORD00061,3,Minuman segar,Pesanan datang agak terlambat
+F00062,ORD00062,2,Tempat nyaman,Harga sesuai dengan kualitas
+F00063,ORD00063,4,Rasa enak,Pelayanan cukup cepat
+F00064,ORD00064,3,Minuman segar,Harga sesuai dengan kualitas
+F00065,ORD00065,4,Minuman segar,Harga sesuai dengan kualitas
+F00066,ORD00066,5,Pesanan terlambat,Porsi dan minuman memuaskan
+F00067,ORD00067,5,Pesanan terlambat,Rasanya enak dan akan kembali
+F00068,ORD00068,5,Harga terjangkau,Tempat nyaman untuk makan
+F00069,ORD00069,4,Rasa enak,Rasanya enak dan akan kembali
+F00070,ORD00070,1,Pelayanan cepat,Tempat nyaman untuk makan
+F00071,ORD00071,4,Pelayanan cepat,Harga sesuai dengan kualitas
+F00072,ORD00072,5,Minuman segar,Pesanan datang agak terlambat
+F00073,ORD00073,2,Rasa enak,Harga sesuai dengan kualitas
+F00074,ORD00074,4,Harga terjangkau,Harga sesuai dengan kualitas
+F00075,ORD00075,4,Tempat nyaman,Porsi dan minuman memuaskan
+F00076,ORD00076,3,Rasa enak,Porsi dan minuman memuaskan
+F00077,ORD00077,5,Minuman segar,Pesanan datang agak terlambat
+F00078,ORD00078,5,Rasa enak,Porsi dan minuman memuaskan
+F00079,ORD00079,4,Porsi sesuai,Rasanya enak dan akan kembali
+F00080,ORD00080,5,Porsi sesuai,Harga sesuai dengan kualitas
+F00081,ORD00081,2,Porsi sesuai,Pesanan datang agak terlambat
+F00082,ORD00082,3,Pelayanan cepat,Porsi dan minuman memuaskan
+F00083,ORD00083,4,Minuman segar,Pesanan datang agak terlambat
+F00084,ORD00084,5,Pesanan terlambat,Pelayanan cukup cepat
+F00085,ORD00085,4,Tempat nyaman,Harga sesuai dengan kualitas
+F00086,ORD00086,2,Pesanan terlambat,Porsi dan minuman memuaskan
+F00087,ORD00087,5,Tempat nyaman,Rasanya enak dan akan kembali
+F00088,ORD00088,4,Pelayanan cepat,Rasanya enak dan akan kembali
+F00089,ORD00089,4,Tempat nyaman,Pesanan datang agak terlambat
+F00090,ORD00090,4,Harga terjangkau,Pesanan datang agak terlambat
+F00091,ORD00091,5,Pesanan terlambat,Pesanan datang agak terlambat
+F00092,ORD00092,5,Pelayanan cepat,Rasanya enak dan akan kembali
+F00093,ORD00093,5,Pelayanan cepat,Pesanan datang agak terlambat
+F00094,ORD00094,3,Minuman segar,Pesanan datang agak terlambat
+F00095,ORD00095,4,Harga terjangkau,Porsi dan minuman memuaskan
+F00096,ORD00096,5,Minuman segar,Tempat nyaman untuk makan
+F00097,ORD00097,4,Tempat nyaman,Tempat nyaman untuk makan
+F00098,ORD00098,4,Tempat nyaman,Rasanya enak dan akan kembali
+F00099,ORD00099,5,Pelayanan cepat,Pesanan datang agak terlambat
+F00100,ORD00100,3,Harga terjangkau,Pesanan datang agak terlambat
+F00101,ORD00101,4,Porsi sesuai,Pelayanan cukup cepat
+F00102,ORD00102,5,Harga terjangkau,Harga sesuai dengan kualitas
+F00103,ORD00103,5,Tempat nyaman,Porsi dan minuman memuaskan
+F00104,ORD00104,5,Minuman segar,Pelayanan cukup cepat
+F00105,ORD00105,5,Pesanan terlambat,Pesanan datang agak terlambat
+F00106,ORD00106,2,Tempat nyaman,Harga sesuai dengan kualitas
+F00107,ORD00107,5,Rasa enak,Rasanya enak dan akan kembali
+F00108,ORD00108,4,Harga terjangkau,Pelayanan cukup cepat
+F00109,ORD00109,5,Pesanan terlambat,Tempat nyaman untuk makan
+F00110,ORD00110,4,Minuman segar,Rasanya enak dan akan kembali
+F00111,ORD00111,5,Pelayanan cepat,Tempat nyaman untuk makan
+F00112,ORD00112,4,Pelayanan cepat,Rasanya enak dan akan kembali
+F00113,ORD00113,5,Minuman segar,Porsi dan minuman memuaskan
+F00114,ORD00114,3,Harga terjangkau,Pesanan datang agak terlambat
+F00115,ORD00115,3,Rasa enak,Pelayanan cukup cepat
+F00116,ORD00116,4,Rasa enak,Harga sesuai dengan kualitas
+F00117,ORD00117,1,Harga terjangkau,Rasanya enak dan akan kembali
+F00118,ORD00118,5,Pesanan terlambat,Pesanan datang agak terlambat
+F00119,ORD00119,4,Pelayanan cepat,Harga sesuai dengan kualitas
+F00120,ORD00120,4,Tempat nyaman,Harga sesuai dengan kualitas
+F00121,ORD00121,2,Porsi sesuai,Pelayanan cukup cepat
+F00122,ORD00122,3,Minuman segar,Pesanan datang agak terlambat
+F00123,ORD00123,4,Harga terjangkau,Harga sesuai dengan kualitas
+F00124,ORD00124,4,Tempat nyaman,Harga sesuai dengan kualitas
+F00125,ORD00125,3,Tempat nyaman,Pelayanan cukup cepat
+F00126,ORD00126,3,Rasa enak,Porsi dan minuman memuaskan
+F00127,ORD00127,3,Rasa enak,Pelayanan cukup cepat
+F00128,ORD00128,4,Porsi sesuai,Tempat nyaman untuk makan
+F00129,ORD00129,3,Rasa enak,Pelayanan cukup cepat
+F00130,ORD00130,4,Porsi sesuai,Rasanya enak dan akan kembali
+F00131,ORD00131,5,Pelayanan cepat,Pelayanan cukup cepat
+F00132,ORD00132,4,Pesanan terlambat,Rasanya enak dan akan kembali
+F00133,ORD00133,4,Minuman segar,Harga sesuai dengan kualitas
+F00134,ORD00134,3,Porsi sesuai,Pesanan datang agak terlambat
+F00135,ORD00135,5,Porsi sesuai,Tempat nyaman untuk makan
+F00136,ORD00136,4,Pelayanan cepat,Pesanan datang agak terlambat
+F00137,ORD00137,4,Pesanan terlambat,Pesanan datang agak terlambat
+F00138,ORD00138,5,Pesanan terlambat,Pelayanan cukup cepat
+F00139,ORD00139,5,Tempat nyaman,Pelayanan cukup cepat
+F00140,ORD00140,4,Rasa enak,Porsi dan minuman memuaskan
+F00141,ORD00141,5,Minuman segar,Rasanya enak dan akan kembali
+F00142,ORD00142,2,Pelayanan cepat,Porsi dan minuman memuaskan
+F00143,ORD00143,5,Minuman segar,Porsi dan minuman memuaskan
+F00144,ORD00144,5,Minuman segar,Pelayanan cukup cepat
+F00145,ORD00145,4,Rasa enak,Pelayanan cukup cepat
+F00146,ORD00146,3,Porsi sesuai,Pelayanan cukup cepat
+F00147,ORD00147,2,Pesanan terlambat,Pesanan datang agak terlambat
+F00148,ORD00148,5,Pelayanan cepat,Pelayanan cukup cepat
+F00149,ORD00149,3,Porsi sesuai,Harga sesuai dengan kualitas
+F00150,ORD00150,3,Rasa enak,Tempat nyaman untuk makan
+F00151,ORD00151,5,Pelayanan cepat,Porsi dan minuman memuaskan
+F00152,ORD00152,5,Minuman segar,Porsi dan minuman memuaskan
+F00153,ORD00153,3,Porsi sesuai,Tempat nyaman untuk makan
+F00154,ORD00154,5,Rasa enak,Pesanan datang agak terlambat
+F00155,ORD00155,4,Pelayanan cepat,Rasanya enak dan akan kembali
+F00156,ORD00156,5,Pelayanan cepat,Rasanya enak dan akan kembali
+F00157,ORD00157,2,Rasa enak,Pesanan datang agak terlambat
+F00158,ORD00158,2,Pelayanan cepat,Tempat nyaman untuk makan
+F00159,ORD00159,4,Pesanan terlambat,Tempat nyaman untuk makan
+F00160,ORD00160,3,Rasa enak,Rasanya enak dan akan kembali
+F00161,ORD00161,4,Tempat nyaman,Porsi dan minuman memuaskan
+F00162,ORD00162,1,Tempat nyaman,Tempat nyaman untuk makan
+F00163,ORD00163,5,Minuman segar,Tempat nyaman untuk makan
+F00164,ORD00164,5,Minuman segar,Tempat nyaman untuk makan
+F00165,ORD00165,5,Porsi sesuai,Tempat nyaman untuk makan
+F00166,ORD00166,5,Tempat nyaman,Pesanan datang agak terlambat
+F00167,ORD00167,5,Harga terjangkau,Harga sesuai dengan kualitas
+F00168,ORD00168,4,Harga terjangkau,Pesanan datang agak terlambat
+F00169,ORD00169,4,Minuman segar,Rasanya enak dan akan kembali
+F00170,ORD00170,5,Porsi sesuai,Porsi dan minuman memuaskan
+F00171,ORD00171,5,Minuman segar,Pelayanan cukup cepat
+F00172,ORD00172,5,Harga terjangkau,Rasanya enak dan akan kembali
+F00173,ORD00173,5,Minuman segar,Rasanya enak dan akan kembali
+F00174,ORD00174,3,Porsi sesuai,Harga sesuai dengan kualitas
+F00175,ORD00175,5,Porsi sesuai,Tempat nyaman untuk makan
+F00176,ORD00176,5,Pesanan terlambat,Rasanya enak dan akan kembali
+F00177,ORD00177,5,Tempat nyaman,Harga sesuai dengan kualitas
+F00178,ORD00178,5,Pesanan terlambat,Pelayanan cukup cepat
+F00179,ORD00179,4,Tempat nyaman,Porsi dan minuman memuaskan
+F00180,ORD00180,5,Pesanan terlambat,Porsi dan minuman memuaskan
+F00181,ORD00181,2,Pelayanan cepat,Rasanya enak dan akan kembali
+F00182,ORD00182,5,Porsi sesuai,Harga sesuai dengan kualitas
+F00183,ORD00183,2,Harga terjangkau,Pesanan datang agak terlambat
+F00184,ORD00184,4,Pesanan terlambat,Pelayanan cukup cepat
+F00185,ORD00185,3,Pelayanan cepat,Tempat nyaman untuk makan
+F00186,ORD00186,4,Porsi sesuai,Tempat nyaman untuk makan
+F00187,ORD00187,3,Porsi sesuai,Rasanya enak dan akan kembali
+F00188,ORD00188,5,Pelayanan cepat,Harga sesuai dengan kualitas
+F00189,ORD00189,4,Tempat nyaman,Pelayanan cukup cepat
+F00190,ORD00190,5,Pesanan terlambat,Porsi dan minuman memuaskan
+F00191,ORD00191,4,Minuman segar,Harga sesuai dengan kualitas
+F00192,ORD00192,1,Porsi sesuai,Pesanan datang agak terlambat
+F00193,ORD00193,5,Harga terjangkau,Rasanya enak dan akan kembali
+F00194,ORD00194,5,Tempat nyaman,Rasanya enak dan akan kembali
+F00195,ORD00195,4,Minuman segar,Rasanya enak dan akan kembali
+F00196,ORD00196,5,Minuman segar,Tempat nyaman untuk makan
+F00197,ORD00197,5,Minuman segar,Harga sesuai dengan kualitas
+F00198,ORD00198,4,Tempat nyaman,Rasanya enak dan akan kembali
+F00199,ORD00199,5,Harga terjangkau,Harga sesuai dengan kualitas
+F00200,ORD00200,5,Pelayanan cepat,Rasanya enak dan akan kembali
+F00201,ORD00201,5,Minuman segar,Pelayanan cukup cepat
+F00202,ORD00202,4,Minuman segar,Pesanan datang agak terlambat
+F00203,ORD00203,1,Pelayanan cepat,Harga sesuai dengan kualitas
+F00204,ORD00204,3,Pelayanan cepat,Harga sesuai dengan kualitas
+F00205,ORD00205,5,Harga terjangkau,Pesanan datang agak terlambat
+F00206,ORD00206,5,Tempat nyaman,Rasanya enak dan akan kembali
+F00207,ORD00207,4,Harga terjangkau,Pelayanan cukup cepat
+F00208,ORD00208,4,Tempat nyaman,Harga sesuai dengan kualitas
+F00209,ORD00209,3,Pesanan terlambat,Rasanya enak dan akan kembali
+F00210,ORD00210,3,Minuman segar,Harga sesuai dengan kualitas
+F00211,ORD00211,5,Minuman segar,Harga sesuai dengan kualitas
+F00212,ORD00212,4,Harga terjangkau,Harga sesuai dengan kualitas
+F00213,ORD00213,3,Porsi sesuai,Pelayanan cukup cepat
+F00214,ORD00214,4,Pesanan terlambat,Pelayanan cukup cepat
+F00215,ORD00215,4,Pelayanan cepat,Pelayanan cukup cepat
+F00216,ORD00216,5,Porsi sesuai,Tempat nyaman untuk makan
+F00217,ORD00217,5,Tempat nyaman,Pesanan datang agak terlambat
+F00218,ORD00218,4,Pesanan terlambat,Rasanya enak dan akan kembali
+F00219,ORD00219,4,Porsi sesuai,Pesanan datang agak terlambat
+F00220,ORD00220,4,Minuman segar,Pelayanan cukup cepat
+F00221,ORD00221,4,Minuman segar,Pesanan datang agak terlambat
+F00222,ORD00222,4,Porsi sesuai,Pelayanan cukup cepat
+F00223,ORD00223,1,Harga terjangkau,Porsi dan minuman memuaskan
+F00224,ORD00224,5,Tempat nyaman,Pelayanan cukup cepat
+F00225,ORD00225,4,Harga terjangkau,Porsi dan minuman memuaskan
+F00226,ORD00226,4,Minuman segar,Pelayanan cukup cepat
+F00227,ORD00227,2,Pelayanan cepat,Rasanya enak dan akan kembali
+F00228,ORD00228,5,Harga terjangkau,Pelayanan cukup cepat
+F00229,ORD00229,3,Pesanan terlambat,Tempat nyaman untuk makan
+F00230,ORD00230,4,Rasa enak,Porsi dan minuman memuaskan
+F00231,ORD00231,5,Pesanan terlambat,Pelayanan cukup cepat
+F00232,ORD00232,4,Pelayanan cepat,Harga sesuai dengan kualitas
+F00233,ORD00233,5,Pelayanan cepat,Harga sesuai dengan kualitas
+F00234,ORD00234,3,Pesanan terlambat,Tempat nyaman untuk makan
+F00235,ORD00235,5,Rasa enak,Tempat nyaman untuk makan
+F00236,ORD00236,5,Pelayanan cepat,Porsi dan minuman memuaskan
+F00237,ORD00237,4,Harga terjangkau,Harga sesuai dengan kualitas
+F00238,ORD00238,5,Pesanan terlambat,Pelayanan cukup cepat
+F00239,ORD00239,4,Rasa enak,Porsi dan minuman memuaskan
+F00240,ORD00240,5,Tempat nyaman,Tempat nyaman untuk makan
+F00241,ORD00241,5,Tempat nyaman,Rasanya enak dan akan kembali
+F00242,ORD00242,5,Harga terjangkau,Harga sesuai dengan kualitas
+F00243,ORD00243,5,Tempat nyaman,Porsi dan minuman memuaskan
+F00244,ORD00244,4,Rasa enak,Tempat nyaman untuk makan
+F00245,ORD00245,4,Harga terjangkau,Harga sesuai dengan kualitas
+F00246,ORD00246,4,Porsi sesuai,Pelayanan cukup cepat
+F00247,ORD00247,5,Pesanan terlambat,Porsi dan minuman memuaskan
+F00248,ORD00248,5,Tempat nyaman,Tempat nyaman untuk makan
+F00249,ORD00249,4,Harga terjangkau,Pelayanan cukup cepat
+F00250,ORD00250,3,Rasa enak,Pesanan datang agak terlambat
+F00251,ORD00251,4,Pelayanan cepat,Pelayanan cukup cepat
+F00252,ORD00252,5,Harga terjangkau,Pesanan datang agak terlambat
+F00253,ORD00253,5,Pesanan terlambat,Harga sesuai dengan kualitas
+F00254,ORD00254,3,Harga terjangkau,Tempat nyaman untuk makan
+F00255,ORD00255,3,Minuman segar,Harga sesuai dengan kualitas
+F00256,ORD00256,4,Pesanan terlambat,Tempat nyaman untuk makan
+F00257,ORD00257,3,Rasa enak,Porsi dan minuman memuaskan
+F00258,ORD00258,5,Harga terjangkau,Pelayanan cukup cepat
+F00259,ORD00259,4,Pesanan terlambat,Harga sesuai dengan kualitas
+F00260,ORD00260,4,Rasa enak,Pesanan datang agak terlambat
+F00261,ORD00261,3,Tempat nyaman,Porsi dan minuman memuaskan
+F00262,ORD00262,4,Minuman segar,Pelayanan cukup cepat
+F00263,ORD00263,5,Tempat nyaman,Pelayanan cukup cepat
+F00264,ORD00264,4,Harga terjangkau,Porsi dan minuman memuaskan
+F00265,ORD00265,1,Pelayanan cepat,Porsi dan minuman memuaskan
+F00266,ORD00266,3,Rasa enak,Harga sesuai dengan kualitas
+F00267,ORD00267,5,Tempat nyaman,Tempat nyaman untuk makan
+F00268,ORD00268,5,Porsi sesuai,Tempat nyaman untuk makan
+F00269,ORD00269,3,Minuman segar,Pesanan datang agak terlambat
+F00270,ORD00270,4,Pesanan terlambat,Harga sesuai dengan kualitas
+F00271,ORD00271,2,Porsi sesuai,Pelayanan cukup cepat
+F00272,ORD00272,4,Pesanan terlambat,Rasanya enak dan akan kembali
+F00273,ORD00273,3,Pesanan terlambat,Rasanya enak dan akan kembali
+F00274,ORD00274,5,Tempat nyaman,Tempat nyaman untuk makan
+F00275,ORD00275,5,Rasa enak,Harga sesuai dengan kualitas
+F00276,ORD00276,3,Tempat nyaman,Tempat nyaman untuk makan
+F00277,ORD00277,4,Minuman segar,Pesanan datang agak terlambat
+F00278,ORD00278,2,Harga terjangkau,Tempat nyaman untuk makan
+F00279,ORD00279,4,Porsi sesuai,Pelayanan cukup cepat
+F00280,ORD00280,2,Rasa enak,Harga sesuai dengan kualitas
+F00281,ORD00281,3,Pelayanan cepat,Harga sesuai dengan kualitas
+F00282,ORD00282,5,Tempat nyaman,Porsi dan minuman memuaskan
+F00283,ORD00283,2,Tempat nyaman,Harga sesuai dengan kualitas
+F00284,ORD00284,5,Minuman segar,Tempat nyaman untuk makan
+F00285,ORD00285,2,Harga terjangkau,Harga sesuai dengan kualitas
+F00286,ORD00286,4,Pesanan terlambat,Tempat nyaman untuk makan
+F00287,ORD00287,4,Pesanan terlambat,Porsi dan minuman memuaskan
+F00288,ORD00288,5,Tempat nyaman,Pesanan datang agak terlambat
+F00289,ORD00289,3,Minuman segar,Porsi dan minuman memuaskan
+F00290,ORD00290,3,Pelayanan cepat,Pelayanan cukup cepat
+F00291,ORD00291,5,Rasa enak,Rasanya enak dan akan kembali
+F00292,ORD00292,5,Porsi sesuai,Rasanya enak dan akan kembali
+F00293,ORD00293,5,Pesanan terlambat,Pesanan datang agak terlambat
+F00294,ORD00294,1,Pelayanan cepat,Porsi dan minuman memuaskan
+F00295,ORD00295,3,Minuman segar,Pesanan datang agak terlambat
+F00296,ORD00296,5,Pelayanan cepat,Harga sesuai dengan kualitas
+F00297,ORD00297,4,Pelayanan cepat,Tempat nyaman untuk makan
+F00298,ORD00298,4,Pelayanan cepat,Porsi dan minuman memuaskan
+F00299,ORD00299,4,Pelayanan cepat,Porsi dan minuman memuaskan
+F00300,ORD00300,3,Porsi sesuai,Pelayanan cukup cepat
+F00301,ORD00301,5,Pesanan terlambat,Porsi dan minuman memuaskan
+F00302,ORD00302,5,Pesanan terlambat,Rasanya enak dan akan kembali
+F00303,ORD00303,3,Minuman segar,Pesanan datang agak terlambat
+F00304,ORD00304,5,Rasa enak,Tempat nyaman untuk makan
+F00305,ORD00305,4,Pesanan terlambat,Pelayanan cukup cepat
+F00306,ORD00306,4,Rasa enak,Porsi dan minuman memuaskan
+F00307,ORD00307,4,Minuman segar,Pesanan datang agak terlambat
+F00308,ORD00308,5,Pesanan terlambat,Rasanya enak dan akan kembali
+F00309,ORD00309,4,Porsi sesuai,Rasanya enak dan akan kembali
+F00310,ORD00310,4,Harga terjangkau,Rasanya enak dan akan kembali
+F00311,ORD00311,5,Tempat nyaman,Pelayanan cukup cepat
+F00312,ORD00312,3,Pesanan terlambat,Rasanya enak dan akan kembali
+F00313,ORD00313,5,Porsi sesuai,Pelayanan cukup cepat
+F00314,ORD00314,4,Pelayanan cepat,Harga sesuai dengan kualitas
+F00315,ORD00315,4,Minuman segar,Porsi dan minuman memuaskan
+F00316,ORD00316,5,Porsi sesuai,Harga sesuai dengan kualitas
+F00317,ORD00317,4,Rasa enak,Tempat nyaman untuk makan
+F00318,ORD00318,4,Minuman segar,Harga sesuai dengan kualitas
+F00319,ORD00319,4,Pelayanan cepat,Porsi dan minuman memuaskan
+F00320,ORD00320,5,Pesanan terlambat,Rasanya enak dan akan kembali
+F00321,ORD00321,5,Rasa enak,Porsi dan minuman memuaskan
+F00322,ORD00322,5,Pelayanan cepat,Harga sesuai dengan kualitas
+F00323,ORD00323,3,Pesanan terlambat,Tempat nyaman untuk makan
+F00324,ORD00324,4,Pesanan terlambat,Tempat nyaman untuk makan
+F00325,ORD00325,4,Pesanan terlambat,Tempat nyaman untuk makan
+F00326,ORD00326,2,Tempat nyaman,Rasanya enak dan akan kembali
+F00327,ORD00327,5,Porsi sesuai,Pelayanan cukup cepat
+F00328,ORD00328,4,Rasa enak,Pelayanan cukup cepat
+F00329,ORD00329,4,Porsi sesuai,Rasanya enak dan akan kembali
+F00330,ORD00330,3,Tempat nyaman,Pesanan datang agak terlambat
+F00331,ORD00331,4,Pesanan terlambat,Tempat nyaman untuk makan
+F00332,ORD00332,4,Minuman segar,Pelayanan cukup cepat
+F00333,ORD00333,4,Pelayanan cepat,Pelayanan cukup cepat
+F00334,ORD00334,4,Tempat nyaman,Porsi dan minuman memuaskan
+F00335,ORD00335,3,Porsi sesuai,Harga sesuai dengan kualitas
+F00336,ORD00336,3,Minuman segar,Tempat nyaman untuk makan
+F00337,ORD00337,5,Pelayanan cepat,Harga sesuai dengan kualitas
+F00338,ORD00338,2,Harga terjangkau,Tempat nyaman untuk makan
+F00339,ORD00339,4,Tempat nyaman,Pelayanan cukup cepat
+F00340,ORD00340,4,Harga terjangkau,Harga sesuai dengan kualitas
+F00341,ORD00341,4,Tempat nyaman,Harga sesuai dengan kualitas
+F00342,ORD00342,5,Rasa enak,Pesanan datang agak terlambat
+F00343,ORD00343,4,Minuman segar,Pesanan datang agak terlambat
+F00344,ORD00344,5,Pesanan terlambat,Rasanya enak dan akan kembali
+F00345,ORD00345,5,Harga terjangkau,Pesanan datang agak terlambat
+F00346,ORD00346,3,Rasa enak,Pesanan datang agak terlambat
+F00347,ORD00347,3,Rasa enak,Tempat nyaman untuk makan
+F00348,ORD00348,4,Harga terjangkau,Pelayanan cukup cepat
+F00349,ORD00349,4,Pesanan terlambat,Porsi dan minuman memuaskan
+F00350,ORD00350,4,Pelayanan cepat,Tempat nyaman untuk makan
+F00351,ORD00351,3,Porsi sesuai,Pelayanan cukup cepat
+F00352,ORD00352,3,Tempat nyaman,Harga sesuai dengan kualitas
+F00353,ORD00353,4,Rasa enak,Tempat nyaman untuk makan
+F00354,ORD00354,5,Harga terjangkau,Pesanan datang agak terlambat
+F00355,ORD00355,5,Pelayanan cepat,Pesanan datang agak terlambat
+F00356,ORD00356,5,Rasa enak,Tempat nyaman untuk makan
+F00357,ORD00357,3,Rasa enak,Rasanya enak dan akan kembali
+F00358,ORD00358,4,Pelayanan cepat,Pelayanan cukup cepat
+F00359,ORD00359,5,Harga terjangkau,Porsi dan minuman memuaskan
+F00360,ORD00360,5,Minuman segar,Pesanan datang agak terlambat
+F00361,ORD00361,4,Pelayanan cepat,Tempat nyaman untuk makan
+F00362,ORD00362,4,Rasa enak,Pelayanan cukup cepat
+F00363,ORD00363,2,Pelayanan cepat,Harga sesuai dengan kualitas
+F00364,ORD00364,5,Tempat nyaman,Porsi dan minuman memuaskan
+F00365,ORD00365,4,Pelayanan cepat,Harga sesuai dengan kualitas
+F00366,ORD00366,4,Tempat nyaman,Pesanan datang agak terlambat
+F00367,ORD00367,4,Minuman segar,Tempat nyaman untuk makan
+F00368,ORD00368,4,Tempat nyaman,Porsi dan minuman memuaskan
+F00369,ORD00369,3,Pesanan terlambat,Porsi dan minuman memuaskan
+F00370,ORD00370,5,Pesanan terlambat,Tempat nyaman untuk makan
+F00371,ORD00371,4,Rasa enak,Porsi dan minuman memuaskan
+F00372,ORD00372,1,Pelayanan cepat,Harga sesuai dengan kualitas
+F00373,ORD00373,4,Tempat nyaman,Porsi dan minuman memuaskan
+F00374,ORD00374,5,Harga terjangkau,Rasanya enak dan akan kembali
+F00375,ORD00375,4,Rasa enak,Rasanya enak dan akan kembali
+F00376,ORD00376,4,Pesanan terlambat,Pelayanan cukup cepat
+F00377,ORD00377,4,Tempat nyaman,Harga sesuai dengan kualitas
+F00378,ORD00378,5,Tempat nyaman,Rasanya enak dan akan kembali
+F00379,ORD00379,5,Pesanan terlambat,Rasanya enak dan akan kembali
+F00380,ORD00380,5,Minuman segar,Rasanya enak dan akan kembali
+F00381,ORD00381,3,Minuman segar,Pelayanan cukup cepat
+F00382,ORD00382,5,Minuman segar,Porsi dan minuman memuaskan
+F00383,ORD00383,5,Tempat nyaman,Harga sesuai dengan kualitas
+F00384,ORD00384,4,Rasa enak,Harga sesuai dengan kualitas
+F00385,ORD00385,4,Pelayanan cepat,Pelayanan cukup cepat
+F00386,ORD00386,3,Tempat nyaman,Pesanan datang agak terlambat
+F00387,ORD00387,4,Tempat nyaman,Harga sesuai dengan kualitas
+F00388,ORD00388,3,Pelayanan cepat,Pesanan datang agak terlambat
+F00389,ORD00389,1,Pelayanan cepat,Porsi dan minuman memuaskan
+F00390,ORD00390,5,Pelayanan cepat,Pesanan datang agak terlambat
+F00391,ORD00391,3,Pesanan terlambat,Pelayanan cukup cepat
+F00392,ORD00392,4,Harga terjangkau,Pesanan datang agak terlambat
+F00393,ORD00393,4,Rasa enak,Porsi dan minuman memuaskan
+F00394,ORD00394,4,Harga terjangkau,Harga sesuai dengan kualitas
+F00395,ORD00395,4,Porsi sesuai,Tempat nyaman untuk makan
+F00396,ORD00396,4,Tempat nyaman,Pesanan datang agak terlambat
+F00397,ORD00397,4,Tempat nyaman,Porsi dan minuman memuaskan
+F00398,ORD00398,5,Pelayanan cepat,Harga sesuai dengan kualitas
+F00399,ORD00399,4,Tempat nyaman,Pesanan datang agak terlambat
+F00400,ORD00400,5,Pelayanan cepat,Pelayanan cukup cepat
+F00401,ORD00401,5,Minuman segar,Porsi dan minuman memuaskan
+F00402,ORD00402,4,Minuman segar,Porsi dan minuman memuaskan
+F00403,ORD00403,3,Tempat nyaman,Rasanya enak dan akan kembali
+F00404,ORD00404,2,Minuman segar,Rasanya enak dan akan kembali
+F00405,ORD00405,5,Porsi sesuai,Rasanya enak dan akan kembali
+F00406,ORD00406,4,Rasa enak,Tempat nyaman untuk makan
+F00407,ORD00407,4,Harga terjangkau,Rasanya enak dan akan kembali
+F00408,ORD00408,5,Pesanan terlambat,Porsi dan minuman memuaskan
+F00409,ORD00409,4,Tempat nyaman,Porsi dan minuman memuaskan
+F00410,ORD00410,5,Harga terjangkau,Pelayanan cukup cepat
+F00411,ORD00411,4,Harga terjangkau,Harga sesuai dengan kualitas
+F00412,ORD00412,5,Pesanan terlambat,Rasanya enak dan akan kembali
+F00413,ORD00413,3,Tempat nyaman,Harga sesuai dengan kualitas
+F00414,ORD00414,3,Pesanan terlambat,Tempat nyaman untuk makan
+F00415,ORD00415,5,Pelayanan cepat,Rasanya enak dan akan kembali
+F00416,ORD00416,3,Minuman segar,Tempat nyaman untuk makan
+F00417,ORD00417,5,Rasa enak,Harga sesuai dengan kualitas
+F00418,ORD00418,5,Rasa enak,Porsi dan minuman memuaskan
+F00419,ORD00419,3,Rasa enak,Rasanya enak dan akan kembali
+F00420,ORD00420,3,Tempat nyaman,Porsi dan minuman memuaskan
+F00421,ORD00421,5,Pesanan terlambat,Pelayanan cukup cepat
+F00422,ORD00422,4,Minuman segar,Tempat nyaman untuk makan
+F00423,ORD00423,5,Harga terjangkau,Rasanya enak dan akan kembali
+F00424,ORD00424,3,Pelayanan cepat,Porsi dan minuman memuaskan
+F00425,ORD00425,5,Tempat nyaman,Harga sesuai dengan kualitas
+F00426,ORD00426,4,Rasa enak,Pesanan datang agak terlambat
+F00427,ORD00427,5,Harga terjangkau,Harga sesuai dengan kualitas
+F00428,ORD00428,4,Porsi sesuai,Porsi dan minuman memuaskan
+F00429,ORD00429,2,Rasa enak,Rasanya enak dan akan kembali
+F00430,ORD00430,5,Porsi sesuai,Pelayanan cukup cepat
+F00431,ORD00431,5,Pelayanan cepat,Rasanya enak dan akan kembali
+F00432,ORD00432,4,Pesanan terlambat,Tempat nyaman untuk makan
+F00433,ORD00433,5,Porsi sesuai,Tempat nyaman untuk makan
+F00434,ORD00434,3,Porsi sesuai,Rasanya enak dan akan kembali
+F00435,ORD00435,3,Pesanan terlambat,Pesanan datang agak terlambat
+F00436,ORD00436,2,Pesanan terlambat,Rasanya enak dan akan kembali
+F00437,ORD00437,4,Pelayanan cepat,Harga sesuai dengan kualitas
+F00438,ORD00438,2,Rasa enak,Harga sesuai dengan kualitas
+F00439,ORD00439,4,Tempat nyaman,Harga sesuai dengan kualitas
+F00440,ORD00440,3,Pesanan terlambat,Rasanya enak dan akan kembali
+F00441,ORD00441,5,Pesanan terlambat,Porsi dan minuman memuaskan
+F00442,ORD00442,5,Porsi sesuai,Pesanan datang agak terlambat
+F00443,ORD00443,5,Tempat nyaman,Porsi dan minuman memuaskan
+F00444,ORD00444,3,Minuman segar,Harga sesuai dengan kualitas
+F00445,ORD00445,5,Harga terjangkau,Pesanan datang agak terlambat
+F00446,ORD00446,3,Pelayanan cepat,Rasanya enak dan akan kembali
+F00447,ORD00447,5,Porsi sesuai,Harga sesuai dengan kualitas
+F00448,ORD00448,4,Rasa enak,Tempat nyaman untuk makan
+F00449,ORD00449,4,Tempat nyaman,Porsi dan minuman memuaskan
+F00450,ORD00450,2,Porsi sesuai,Harga sesuai dengan kualitas
+F00451,ORD00451,5,Porsi sesuai,Rasanya enak dan akan kembali
+F00452,ORD00452,5,Pelayanan cepat,Porsi dan minuman memuaskan
+F00453,ORD00453,5,Pelayanan cepat,Rasanya enak dan akan kembali
+F00454,ORD00454,5,Rasa enak,Pelayanan cukup cepat
+F00455,ORD00455,5,Rasa enak,Pelayanan cukup cepat
+F00456,ORD00456,3,Porsi sesuai,Porsi dan minuman memuaskan
+F00457,ORD00457,5,Porsi sesuai,Rasanya enak dan akan kembali
+F00458,ORD00458,4,Harga terjangkau,Porsi dan minuman memuaskan
+F00459,ORD00459,4,Harga terjangkau,Pelayanan cukup cepat
+F00460,ORD00460,3,Tempat nyaman,Pesanan datang agak terlambat
+F00461,ORD00461,5,Pelayanan cepat,Rasanya enak dan akan kembali
+F00462,ORD00462,5,Rasa enak,Tempat nyaman untuk makan
+F00463,ORD00463,3,Pesanan terlambat,Pesanan datang agak terlambat
+F00464,ORD00464,4,Rasa enak,Harga sesuai dengan kualitas
+F00465,ORD00465,4,Rasa enak,Porsi dan minuman memuaskan
+F00466,ORD00466,5,Porsi sesuai,Harga sesuai dengan kualitas
+F00467,ORD00467,5,Pesanan terlambat,Pesanan datang agak terlambat
+F00468,ORD00468,4,Harga terjangkau,Pelayanan cukup cepat
+F00469,ORD00469,4,Pelayanan cepat,Pelayanan cukup cepat
+F00470,ORD00470,4,Pelayanan cepat,Porsi dan minuman memuaskan
+F00471,ORD00471,4,Harga terjangkau,Pesanan datang agak terlambat
+F00472,ORD00472,4,Tempat nyaman,Porsi dan minuman memuaskan
+F00473,ORD00473,2,Harga terjangkau,Tempat nyaman untuk makan
+F00474,ORD00474,3,Pelayanan cepat,Tempat nyaman untuk makan
+F00475,ORD00475,4,Pelayanan cepat,Harga sesuai dengan kualitas
+F00476,ORD00476,5,Rasa enak,Harga sesuai dengan kualitas
+F00477,ORD00477,4,Tempat nyaman,Pelayanan cukup cepat
+F00478,ORD00478,3,Pelayanan cepat,Pesanan datang agak terlambat
+F00479,ORD00479,5,Pelayanan cepat,Pelayanan cukup cepat
+F00480,ORD00480,5,Harga terjangkau,Harga sesuai dengan kualitas
+F00481,ORD00481,4,Harga terjangkau,Rasanya enak dan akan kembali
+F00482,ORD00482,1,Pelayanan cepat,Harga sesuai dengan kualitas
+F00483,ORD00483,5,Pesanan terlambat,Porsi dan minuman memuaskan
+F00484,ORD00484,4,Tempat nyaman,Rasanya enak dan akan kembali
+F00485,ORD00485,5,Tempat nyaman,Pesanan datang agak terlambat
+F00486,ORD00486,4,Harga terjangkau,Rasanya enak dan akan kembali
+F00487,ORD00487,1,Rasa enak,Tempat nyaman untuk makan
+F00488,ORD00488,4,Tempat nyaman,Tempat nyaman untuk makan
+F00489,ORD00489,5,Pesanan terlambat,Pesanan datang agak terlambat
+F00490,ORD00490,4,Rasa enak,Porsi dan minuman memuaskan
+F00491,ORD00491,3,Harga terjangkau,Tempat nyaman untuk makan
+F00492,ORD00492,4,Rasa enak,Tempat nyaman untuk makan
+F00493,ORD00493,5,Pesanan terlambat,Rasanya enak dan akan kembali
+F00494,ORD00494,3,Rasa enak,Porsi dan minuman memuaskan
+F00495,ORD00495,5,Pelayanan cepat,Pelayanan cukup cepat
+F00496,ORD00496,5,Tempat nyaman,Tempat nyaman untuk makan
+F00497,ORD00497,4,Pesanan terlambat,Rasanya enak dan akan kembali
+F00498,ORD00498,5,Porsi sesuai,Pelayanan cukup cepat
+F00499,ORD00499,5,Harga terjangkau,Pesanan datang agak terlambat
+F00500,ORD00500,4,Rasa enak,Porsi dan minuman memuaskan
+F00501,ORD00501,1,Tempat nyaman,Pelayanan cukup cepat
+F00502,ORD00502,4,Porsi sesuai,Pesanan datang agak terlambat
+F00503,ORD00503,3,Rasa enak,Porsi dan minuman memuaskan
+F00504,ORD00504,4,Porsi sesuai,Tempat nyaman untuk makan
+F00505,ORD00505,5,Tempat nyaman,Pelayanan cukup cepat
+F00506,ORD00506,5,Rasa enak,Rasanya enak dan akan kembali
+F00507,ORD00507,4,Pesanan terlambat,Porsi dan minuman memuaskan
+F00508,ORD00508,4,Rasa enak,Rasanya enak dan akan kembali
+F00509,ORD00509,1,Tempat nyaman,Pelayanan cukup cepat
+F00510,ORD00510,4,Pelayanan cepat,Rasanya enak dan akan kembali
+F00511,ORD00511,2,Pesanan terlambat,Harga sesuai dengan kualitas
+F00512,ORD00512,5,Rasa enak,Tempat nyaman untuk makan
+F00513,ORD00513,5,Rasa enak,Harga sesuai dengan kualitas
+F00514,ORD00514,3,Harga terjangkau,Pesanan datang agak terlambat
+F00515,ORD00515,5,Minuman segar,Rasanya enak dan akan kembali
+F00516,ORD00516,4,Rasa enak,Pelayanan cukup cepat
+F00517,ORD00517,5,Harga terjangkau,Rasanya enak dan akan kembali
+F00518,ORD00518,4,Porsi sesuai,Rasanya enak dan akan kembali
+F00519,ORD00519,3,Tempat nyaman,Tempat nyaman untuk makan
+F00520,ORD00520,4,Harga terjangkau,Pelayanan cukup cepat
+F00521,ORD00521,2,Porsi sesuai,Rasanya enak dan akan kembali
+F00522,ORD00522,4,Porsi sesuai,Tempat nyaman untuk makan
+F00523,ORD00523,3,Tempat nyaman,Tempat nyaman untuk makan
+F00524,ORD00524,5,Porsi sesuai,Porsi dan minuman memuaskan
+F00525,ORD00525,5,Pesanan terlambat,Pesanan datang agak terlambat
+F00526,ORD00526,2,Harga terjangkau,Tempat nyaman untuk makan
+F00527,ORD00527,4,Harga terjangkau,Tempat nyaman untuk makan
+F00528,ORD00528,5,Minuman segar,Rasanya enak dan akan kembali
+F00529,ORD00529,3,Minuman segar,Tempat nyaman untuk makan
+F00530,ORD00530,4,Minuman segar,Pesanan datang agak terlambat
+F00531,ORD00531,5,Pesanan terlambat,Rasanya enak dan akan kembali
+F00532,ORD00532,4,Tempat nyaman,Porsi dan minuman memuaskan
+F00533,ORD00533,5,Rasa enak,Pesanan datang agak terlambat
+F00534,ORD00534,4,Rasa enak,Harga sesuai dengan kualitas
+F00535,ORD00535,4,Minuman segar,Pelayanan cukup cepat
+F00536,ORD00536,3,Tempat nyaman,Porsi dan minuman memuaskan
+F00537,ORD00537,1,Rasa enak,Tempat nyaman untuk makan
+F00538,ORD00538,2,Pelayanan cepat,Porsi dan minuman memuaskan
+F00539,ORD00539,5,Rasa enak,Pesanan datang agak terlambat
+F00540,ORD00540,5,Harga terjangkau,Pesanan datang agak terlambat
+F00541,ORD00541,5,Pesanan terlambat,Pelayanan cukup cepat
+F00542,ORD00542,3,Tempat nyaman,Porsi dan minuman memuaskan
+F00543,ORD00543,4,Porsi sesuai,Pelayanan cukup cepat
+F00544,ORD00544,5,Harga terjangkau,Rasanya enak dan akan kembali
+F00545,ORD00545,5,Minuman segar,Tempat nyaman untuk makan
+F00546,ORD00546,3,Porsi sesuai,Porsi dan minuman memuaskan
+F00547,ORD00547,5,Rasa enak,Porsi dan minuman memuaskan
+F00548,ORD00548,3,Pelayanan cepat,Porsi dan minuman memuaskan
+F00549,ORD00549,3,Porsi sesuai,Pesanan datang agak terlambat
+F00550,ORD00550,5,Harga terjangkau,Porsi dan minuman memuaskan
+F00551,ORD00551,4,Porsi sesuai,Tempat nyaman untuk makan
+F00552,ORD00552,4,Tempat nyaman,Tempat nyaman untuk makan
+F00553,ORD00553,4,Rasa enak,Pelayanan cukup cepat
+F00554,ORD00554,5,Porsi sesuai,Harga sesuai dengan kualitas
+F00555,ORD00555,3,Porsi sesuai,Pelayanan cukup cepat
+F00556,ORD00556,5,Pesanan terlambat,Pelayanan cukup cepat
+F00557,ORD00557,4,Tempat nyaman,Tempat nyaman untuk makan
+F00558,ORD00558,3,Rasa enak,Pesanan datang agak terlambat
+F00559,ORD00559,4,Porsi sesuai,Pelayanan cukup cepat
+F00560,ORD00560,4,Pesanan terlambat,Tempat nyaman untuk makan
+F00561,ORD00561,3,Pesanan terlambat,Pelayanan cukup cepat
+F00562,ORD00562,4,Pelayanan cepat,Pesanan datang agak terlambat
+F00563,ORD00563,4,Porsi sesuai,Harga sesuai dengan kualitas
+F00564,ORD00564,4,Porsi sesuai,Harga sesuai dengan kualitas
+F00565,ORD00565,5,Minuman segar,Rasanya enak dan akan kembali
+F00566,ORD00566,5,Harga terjangkau,Tempat nyaman untuk makan
+F00567,ORD00567,4,Porsi sesuai,Pesanan datang agak terlambat
+F00568,ORD00568,4,Tempat nyaman,Pelayanan cukup cepat
+F00569,ORD00569,4,Pesanan terlambat,Rasanya enak dan akan kembali
+F00570,ORD00570,4,Pesanan terlambat,Pelayanan cukup cepat
+F00571,ORD00571,2,Porsi sesuai,Harga sesuai dengan kualitas
+F00572,ORD00572,4,Porsi sesuai,Pesanan datang agak terlambat
+F00573,ORD00573,3,Rasa enak,Rasanya enak dan akan kembali
+F00574,ORD00574,4,Porsi sesuai,Harga sesuai dengan kualitas
+F00575,ORD00575,5,Porsi sesuai,Pelayanan cukup cepat
+F00576,ORD00576,4,Harga terjangkau,Harga sesuai dengan kualitas
+F00577,ORD00577,4,Harga terjangkau,Pesanan datang agak terlambat
+F00578,ORD00578,4,Porsi sesuai,Rasanya enak dan akan kembali
+F00579,ORD00579,5,Harga terjangkau,Tempat nyaman untuk makan
+F00580,ORD00580,4,Tempat nyaman,Harga sesuai dengan kualitas
+F00581,ORD00581,4,Porsi sesuai,Tempat nyaman untuk makan
+F00582,ORD00582,5,Porsi sesuai,Harga sesuai dengan kualitas
+F00583,ORD00583,2,Pelayanan cepat,Harga sesuai dengan kualitas
+F00584,ORD00584,4,Porsi sesuai,Rasanya enak dan akan kembali
+F00585,ORD00585,4,Tempat nyaman,Porsi dan minuman memuaskan
+F00586,ORD00586,5,Rasa enak,Tempat nyaman untuk makan
+F00587,ORD00587,5,Minuman segar,Harga sesuai dengan kualitas
+F00588,ORD00588,5,Pelayanan cepat,Tempat nyaman untuk makan
+F00589,ORD00589,4,Pelayanan cepat,Pesanan datang agak terlambat
+F00590,ORD00590,3,Pelayanan cepat,Tempat nyaman untuk makan
+F00591,ORD00591,4,Harga terjangkau,Porsi dan minuman memuaskan
+F00592,ORD00592,5,Pelayanan cepat,Rasanya enak dan akan kembali
+F00593,ORD00593,5,Pelayanan cepat,Porsi dan minuman memuaskan
+F00594,ORD00594,5,Tempat nyaman,Pelayanan cukup cepat
+F00595,ORD00595,3,Pelayanan cepat,Porsi dan minuman memuaskan
+F00596,ORD00596,5,Pelayanan cepat,Rasanya enak dan akan kembali
+F00597,ORD00597,5,Minuman segar,Rasanya enak dan akan kembali
+F00598,ORD00598,5,Pesanan terlambat,Rasanya enak dan akan kembali
+F00599,ORD00599,5,Rasa enak,Pesanan datang agak terlambat
+F00600,ORD00600,4,Rasa enak,Pelayanan cukup cepat
+F00601,ORD00601,4,Porsi sesuai,Pesanan datang agak terlambat
+F00602,ORD00602,4,Pelayanan cepat,Harga sesuai dengan kualitas
+F00603,ORD00603,2,Pelayanan cepat,Rasanya enak dan akan kembali
+F00604,ORD00604,5,Pesanan terlambat,Pesanan datang agak terlambat
+F00605,ORD00605,5,Porsi sesuai,Harga sesuai dengan kualitas
+F00606,ORD00606,5,Tempat nyaman,Tempat nyaman untuk makan
+F00607,ORD00607,4,Porsi sesuai,Porsi dan minuman memuaskan
+F00608,ORD00608,2,Tempat nyaman,Pesanan datang agak terlambat
+F00609,ORD00609,4,Rasa enak,Rasanya enak dan akan kembali
+F00610,ORD00610,5,Porsi sesuai,Pesanan datang agak terlambat
+F00611,ORD00611,5,Minuman segar,Tempat nyaman untuk makan
+F00612,ORD00612,5,Minuman segar,Rasanya enak dan akan kembali
+F00613,ORD00613,4,Rasa enak,Porsi dan minuman memuaskan
+F00614,ORD00614,4,Harga terjangkau,Pelayanan cukup cepat
+F00615,ORD00615,5,Pesanan terlambat,Rasanya enak dan akan kembali
+F00616,ORD00616,3,Rasa enak,Pelayanan cukup cepat
+F00617,ORD00617,5,Minuman segar,Harga sesuai dengan kualitas
+F00618,ORD00618,4,Rasa enak,Pesanan datang agak terlambat
+F00619,ORD00619,1,Pelayanan cepat,Harga sesuai dengan kualitas
+F00620,ORD00620,1,Minuman segar,Tempat nyaman untuk makan
+F00621,ORD00621,5,Harga terjangkau,Rasanya enak dan akan kembali
+F00622,ORD00622,4,Pesanan terlambat,Tempat nyaman untuk makan
+F00623,ORD00623,5,Harga terjangkau,Pelayanan cukup cepat
+F00624,ORD00624,5,Porsi sesuai,Pesanan datang agak terlambat
+F00625,ORD00625,4,Rasa enak,Pelayanan cukup cepat
+F00626,ORD00626,5,Pesanan terlambat,Porsi dan minuman memuaskan
+F00627,ORD00627,5,Rasa enak,Tempat nyaman untuk makan
+F00628,ORD00628,3,Pelayanan cepat,Pelayanan cukup cepat
+F00629,ORD00629,5,Harga terjangkau,Porsi dan minuman memuaskan
+F00630,ORD00630,4,Harga terjangkau,Pesanan datang agak terlambat
+F00631,ORD00631,4,Pelayanan cepat,Pelayanan cukup cepat
+F00632,ORD00632,4,Porsi sesuai,Tempat nyaman untuk makan
+F00633,ORD00633,5,Tempat nyaman,Pelayanan cukup cepat
+F00634,ORD00634,1,Minuman segar,Harga sesuai dengan kualitas
+F00635,ORD00635,4,Rasa enak,Pesanan datang agak terlambat
+F00636,ORD00636,5,Pelayanan cepat,Harga sesuai dengan kualitas
+F00637,ORD00637,3,Tempat nyaman,Porsi dan minuman memuaskan
+F00638,ORD00638,5,Pesanan terlambat,Harga sesuai dengan kualitas
+F00639,ORD00639,5,Tempat nyaman,Tempat nyaman untuk makan
+F00640,ORD00640,2,Pelayanan cepat,Pelayanan cukup cepat
+F00641,ORD00641,3,Harga terjangkau,Pesanan datang agak terlambat
+F00642,ORD00642,5,Minuman segar,Tempat nyaman untuk makan
+F00643,ORD00643,3,Rasa enak,Pelayanan cukup cepat
+F00644,ORD00644,2,Pelayanan cepat,Harga sesuai dengan kualitas
+F00645,ORD00645,5,Harga terjangkau,Porsi dan minuman memuaskan
+F00646,ORD00646,5,Porsi sesuai,Tempat nyaman untuk makan
+F00647,ORD00647,5,Rasa enak,Harga sesuai dengan kualitas
+F00648,ORD00648,4,Pelayanan cepat,Porsi dan minuman memuaskan
+F00649,ORD00649,5,Pelayanan cepat,Rasanya enak dan akan kembali
+F00650,ORD00650,5,Pesanan terlambat,Tempat nyaman untuk makan

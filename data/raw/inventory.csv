@@ -1,0 +1,9 @@
+item_id,item_name,unit,stock_qty,minimum_stock,unit_cost,stock_status
+I01,Beras,kg,38,12,18000,Aman
+I02,Ayam,kg,16,8,42000,Aman
+I03,Daging sapi,kg,9,6,135000,Aman
+I04,Cabai,kg,7,5,48000,Aman
+I05,Susu,liter,12,6,22000,Aman
+I06,Teh,pack,14,5,16000,Aman
+I07,Kentang,kg,11,5,19000,Aman
+I08,Pisang,sisir,8,4,26000,Aman

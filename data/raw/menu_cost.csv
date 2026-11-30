@@ -1,0 +1,13 @@
+menu_id,menu_name,category,selling_price,food_cost,gross_margin
+M01,Nasi Ayam Rempah,Makanan Utama,32000,17000,0.46875
+M02,Rendang Rice Bowl,Makanan Utama,38000,22000,0.42105263157894735
+M03,Mie Lado Mudo,Makanan Utama,30000,14500,0.5166666666666667
+M04,Dori Sambal Matah,Makanan Utama,36000,19500,0.4583333333333333
+M05,Sate Padang Mini,Makanan Utama,28000,16000,0.42857142857142855
+M06,Es Teh serai,Minuman,12000,4000,0.6666666666666666
+M07,Kopi Susu NARA,Minuman,18000,7000,0.6111111111111112
+M08,Lemon Mint,Minuman,16000,5500,0.65625
+M09,Pisang Karamel,Dessert,20000,9000,0.55
+M10,Puding Gula Aren,Dessert,18000,7500,0.5833333333333334
+M11,Kentang Rempah,Snack,22000,10500,0.5227272727272727
+M12,Tahu Crispy,Snack,17000,7000,0.5882352941176471
