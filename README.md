@@ -1,4 +1,4 @@
-# NARA Kitchen — Dashboard Manajemen Restoran
+# NAra Kitchen — Dashboard Manajemen Restoran
 
 Proyek akhir Visualisasi Data. Aplikasi dibuat dengan Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly, dan Streamlit.
 
