@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-st.set_page_config(page_title="ARA Kitchen | Analytics", page_icon="🍽️",
+st.set_page_config(page_title="NARA Kitchen | Analytics", page_icon="🍽️",
                    layout="wide", initial_sidebar_state="expanded")
 
 # Tampilkan pesan yang jelas jika library belum terpasang, alih-alih traceback.
@@ -109,7 +109,7 @@ min_date = orders.order_date.min().date()
 max_date = orders.order_date.max().date()
 
 # ---------- Sidebar ----------
-st.sidebar.title("🍽️ ARA Kitchen")
+st.sidebar.title("🍽️ NARA Kitchen")
 st.sidebar.caption("Restaurant Business Intelligence")
 page = st.sidebar.radio("NAVIGASI", ["Overview", "Orders", "Kitchen", "Inventory",
                                       "Sales & Reports", "Food Cost & Profit"])
@@ -137,7 +137,7 @@ if isinstance(date_range, (tuple, list)):
 else:
     start_date = end_date = date_range
 
-st.title("ARA Kitchen")
+st.title("NARA Kitchen")
 st.caption(f"Dashboard Manajemen Restoran | Periode data {min_date:%d %b %Y} – {max_date:%d %b %Y}")
 
 # ---------- Filter global ----------
@@ -263,7 +263,7 @@ if page == "Overview":
                      labels={"category": "Kategori", "line_revenue": "Pendapatan (Rp)"})
         fig.update_layout(showlegend=False)
         show_plot(fig)
-    st.markdown("#### Lokasi cabang ARA Kitchen")
+    st.markdown("#### Lokasi cabang NARA Kitchen")
     branch_sales = rev_source.groupby("branch_id", as_index=False).revenue.sum()
     geo = data["branches"].merge(branch_sales, on="branch_id", how="left").fillna({"revenue": 0})
     show_plot(branch_map(geo))
@@ -387,7 +387,7 @@ elif page == "Sales & Reports":
     report = f_orders.sort_values("order_date").copy()
     st.download_button("⬇️ Unduh transaksi terfilter (CSV)",
                        report.to_csv(index=False).encode("utf-8"),
-                       file_name=f"ara_transaksi_{start_date}_{end_date}.csv", mime="text/csv")
+                       file_name=f"nara_transaksi_{start_date}_{end_date}.csv", mime="text/csv")
 
 elif page == "Food Cost & Profit":
     st.header("Food Cost & Profit | Profitabilitas Menu")
@@ -422,5 +422,5 @@ elif page == "Food Cost & Profit":
         st.success("Semua menu memiliki margin minimal 35%.")
 
 st.markdown("---")
-st.caption("ARA Kitchen • Proyek Akhir Visualisasi Data • "
+st.caption("NARA Kitchen • Proyek Akhir Visualisasi Data • "
            "Seluruh data merupakan data sintetis untuk simulasi akademik.")
